@@ -13,7 +13,7 @@
       "destination": "https://bydcarss.com/admin/$1"
     },
     {
-      "source": "/((?!api/|admin/).*)",
+      "source": "/((?!api/|admin/|downloads/).*)",
       "destination": "/index.html"
     }
   ]
